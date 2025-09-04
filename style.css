@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container {
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    border: solid 1px;
+    background: #995DB5;
+
+
+}
+
+.block1 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 67px;
+    margin-top: 85px;
+    gap: 40px;
+
+}
+
+.block2 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 67px;
+    gap: 40px;
+}
+
+.block3 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 67px;
+    gap: 40px;
+}
+
+.box {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border-width: 1px;
+    background: #F7941F;
+    border: 1px solid #000000;
+    margin: 3px;
+}
+
+
+.flex {
+    display: flex;
+    justify-content: start;
+}
+
+
+.flex2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex3 {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.flex4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.flex5 {
+    display: flex;
+    justify-content: start;
+}
+
+.flex6 {
+    display: flex;
+    justify-content: end;
+}
+
+.flex7 {
+    display: flex;
+    justify-content: center;
+}
+
+.flex8 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.flex9 {
+    display: flex;
+    justify-content: start;
+}
+
+.flex10 {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: 240px;
+    height: 240px;
+}
+
+.flex11 {
+    display: flex;
+    align-items: center  ;
+    justify-content: flex-start;
+    width: 240px;
+    height: 240px;
+}
+
+.flex12 {
+    display: flex;
+    justify-content: space-evenly;
+}
